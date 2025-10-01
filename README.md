@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🎓 **AI/ML Engineer | Software Engineer**
-💻 Passionate about building AI applications that empower and have real-world impact
+**AI/ML Engineer | Software Engineer**  
+Passionate about building intelligent applications that solve real-world problems
 
 
 ---
