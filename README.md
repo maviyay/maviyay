@@ -30,8 +30,8 @@ Here are some ideas to get you started:
 ---
 
 ## Tech Stack  
-**Languages & Frameworks:** Python, JavaScript, React.js, Node.js, Next.js 
-**AI/ML:** PyTorch, TensorFlow, scikit-learn, OpenAI API, LangChain
+**Languages & Frameworks:** Python, JavaScript, React.js, Node.js, Next.js  
+**AI/ML:** PyTorch, TensorFlow, scikit-learn, OpenAI API, LangChain  
 **Databases & Tools:** Firebase, MongoDB, SQL, Git/GitHub  
 
 ---
